@@ -1,0 +1,5 @@
+.env*
+node_modules/
+.claude/memory/
+.claude/plans/
+.DS_Store
