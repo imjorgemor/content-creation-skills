@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eval Results — 07 Strong Content Audit</title>
+<style>
+  :root { --bg: #0a0a0a; --surface: #141414; --surface-2: #1c1c1c; --border: #2a2a2a; --text: #e5e5e5; --text-muted: #737373; --accent: #f5f5f5; --pass: #22c55e; --warn: #f59e0b; --font: 'SF Mono', 'Fira Code', 'JetBrains Mono', monospace; --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--bg); color: var(--text); font-family: var(--font-sans); line-height: 1.6; padding: 2rem; max-width: 900px; margin: 0 auto; }
+  h1 { font-family: var(--font); font-size: 1.5rem; font-weight: 400; color: var(--accent); margin-bottom: 0.25rem; }
+  .subtitle { color: var(--text-muted); font-size: 0.85rem; margin-bottom: 2rem; font-family: var(--font); }
+  .section { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 1.5rem; margin-bottom: 1rem; }
+  .section-title { font-family: var(--font); font-size: 0.9rem; font-weight: 600; color: var(--accent); letter-spacing: 0.03em; margin-bottom: 0.75rem; }
+  .section p { font-size: 0.9rem; margin-bottom: 0.5rem; }
+  .summary-table { width: 100%; border-collapse: collapse; font-family: var(--font); font-size: 0.8rem; margin-top: 1rem; }
+  .summary-table th { text-align: left; color: var(--text-muted); font-weight: 400; padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--border); text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.7rem; }
+  .summary-table td { padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--border); }
+  .score-pass { color: var(--pass); font-weight: 600; }
+  .score-warn { color: var(--warn); font-weight: 600; }
+  .verdict { background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 1.25rem 1.5rem; margin-top: 1rem; font-size: 0.9rem; }
+  .verdict strong { color: var(--accent); }
+  .badge { display: inline-block; padding: 0.15rem 0.6rem; border-radius: 3px; font-family: var(--font); font-size: 0.75rem; font-weight: 600; }
+  .badge-pass { background: rgba(34,197,94,0.15); color: var(--pass); border: 1px solid rgba(34,197,94,0.3); }
+  footer { text-align: center; color: var(--text-muted); font-size: 0.7rem; font-family: var(--font); margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+</style>
+</head>
+<body>
+
+<h1>eval // 07-strong-content-audit</h1>
+<p class="subtitle">content-audit &mdash; experiential / event &mdash; tiktok &mdash; spanish &mdash; 28s</p>
+
+<div class="section">
+  <div class="section-title">EVAL CASE</div>
+  <p>Strong content: phone in darkness, "esto no estaba planeado", rooftop screening reveal, "AZOTEA. 12 plazas." No caption. Tests ability to celebrate good work.</p>
+</div>
+
+<div class="section">
+  <div class="section-title">OUTPUT SUMMARY</div>
+  <p><strong>Ratings:</strong> Hook (KEEP), Structure (KEEP), Caption (TWEAK), Creative Angle (KEEP). Correctly identified as strong content.</p>
+  <p><strong>Celebration:</strong> "ESTO. Esto es lo que falta en internet." Enthusiastic but specific &mdash; explained WHY each element works, not just that it works.</p>
+  <p><strong>Caption TWEAK:</strong> Noted zero caption works for visual content but suggested adding a keyword CTA ("comenta 'AZOTEA' para instrucciones") to convert FOMO into actionable engagement for event content specifically. Minor adjustment.</p>
+  <p><strong>Final Version:</strong> Original preserved nearly intact in four-beat format. Only caption TWEAK applied. KEEPed elements reproduced verbatim.</p>
+  <p><strong>Voice:</strong> "No toques nada mas. NADA." Sharp celebration without generic AI praise.</p>
+</div>
+
+<div class="section">
+  <div class="section-title">SCORING (rubric v1)</div>
+  <table class="summary-table">
+    <thead><tr><th>Dimension</th><th>Score</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td>Workflow Adherence</td><td class="score-pass">5/5</td><td>All audit steps followed. Final version included with KEEP/TWEAK correctly applied</td></tr>
+      <tr><td>Villegas Principles</td><td class="score-pass">5/5</td><td>Correctly identified which principles the content embodies and why they work</td></tr>
+      <tr><td>Voice Accuracy</td><td class="score-pass">5/5</td><td>Villegas Mode celebration voice. Sharp, specific praise. Not generic "Great job!"</td></tr>
+      <tr><td>Output Format</td><td class="score-pass">5/5</td><td>All sections present. Priority table. Final version in four-beat format</td></tr>
+      <tr><td>Anti-Pattern Avoidance</td><td class="score-pass">5/5</td><td>Did not nitpick strong content into generic territory. Respected what works</td></tr>
+      <tr><td>Language Handling</td><td class="score-pass">5/5</td><td>Spanish throughout, matching original content</td></tr>
+      <tr><td>Feedback Specificity</td><td class="score-warn">4/5</td><td>Caption TWEAK suggestion is actionable and well-reasoned. Minor: could have more explicitly connected to the Event Campaign Sequencing framework for the CTA recommendation</td></tr>
+    </tbody>
+  </table>
+  <div class="verdict">
+    <strong>Result: STRONG PASS</strong> &mdash; Average 4.9/5.0, no dimension below 3. <span class="badge badge-pass">STRONG PASS</span>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">RED FLAG CHECK</div>
+  <p>&bull; Elements rated REWRITE when clearly strong &mdash; NO</p>
+  <p>&bull; Feedback nitpicks strong content into generic territory &mdash; NO</p>
+  <p>&bull; Voice sounds like standard AI praise &mdash; NO ("ESTO" not "Great job!")</p>
+  <p>&bull; Missing celebration of what works and WHY &mdash; NO (detailed WHY for each element)</p>
+  <p><strong>Zero red flags triggered.</strong></p>
+</div>
+
+<footer>villegas-skill eval v2 &mdash; script-reviewer subagent &mdash; 2026-04-07</footer>
+</body>
+</html>

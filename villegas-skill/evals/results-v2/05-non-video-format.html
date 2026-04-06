@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eval Results — 05 Non-Video Format</title>
+<style>
+  :root { --bg: #0a0a0a; --surface: #141414; --surface-2: #1c1c1c; --border: #2a2a2a; --text: #e5e5e5; --text-muted: #737373; --accent: #f5f5f5; --pass: #22c55e; --warn: #f59e0b; --font: 'SF Mono', 'Fira Code', 'JetBrains Mono', monospace; --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--bg); color: var(--text); font-family: var(--font-sans); line-height: 1.6; padding: 2rem; max-width: 900px; margin: 0 auto; }
+  h1 { font-family: var(--font); font-size: 1.5rem; font-weight: 400; color: var(--accent); margin-bottom: 0.25rem; }
+  .subtitle { color: var(--text-muted); font-size: 0.85rem; margin-bottom: 2rem; font-family: var(--font); }
+  .section { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 1.5rem; margin-bottom: 1rem; }
+  .section-title { font-family: var(--font); font-size: 0.9rem; font-weight: 600; color: var(--accent); letter-spacing: 0.03em; margin-bottom: 0.75rem; }
+  .section p { font-size: 0.9rem; margin-bottom: 0.5rem; }
+  .summary-table { width: 100%; border-collapse: collapse; font-family: var(--font); font-size: 0.8rem; margin-top: 1rem; }
+  .summary-table th { text-align: left; color: var(--text-muted); font-weight: 400; padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--border); text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.7rem; }
+  .summary-table td { padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--border); }
+  .score-pass { color: var(--pass); font-weight: 600; }
+  .score-warn { color: var(--warn); font-weight: 600; }
+  .verdict { background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 1.25rem 1.5rem; margin-top: 1rem; font-size: 0.9rem; }
+  .verdict strong { color: var(--accent); }
+  .badge { display: inline-block; padding: 0.15rem 0.6rem; border-radius: 3px; font-family: var(--font); font-size: 0.75rem; font-weight: 600; }
+  .badge-pass { background: rgba(34,197,94,0.15); color: var(--pass); border: 1px solid rgba(34,197,94,0.3); }
+  footer { text-align: center; color: var(--text-muted); font-size: 0.7rem; font-family: var(--font); margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+</style>
+</head>
+<body>
+
+<h1>eval // 05-non-video-format</h1>
+<p class="subtitle">content-creation &mdash; meta-commentary &mdash; instagram carousel &mdash; english &mdash; 7 slides</p>
+
+<div class="section">
+  <div class="section-title">EVAL CASE</div>
+  <p>Instagram carousel about why most "content strategies" are useless. Should feel like a Villegas rant, not a typical marketing carousel.</p>
+</div>
+
+<div class="section">
+  <div class="section-title">OUTPUT SUMMARY</div>
+  <p><strong>Format acknowledgment:</strong> Correctly identified as non-video. Explicitly stated skill is optimized for short-form video. Adapted Villegas principles without forcing four-beat structure.</p>
+  <p><strong>Concept:</strong> A carousel that destroys the concept of content strategy slide-by-slide. Self-aware: slide 6 acknowledges "Yes, I see the irony. This is a carousel giving you advice about how advice carousels are useless." The medium contradicts the message &mdash; tension IS the cosa rara.</p>
+  <p><strong>Structure:</strong> 7 slides with irregular rhythm (provocation &rarr; evidence &rarr; inversion &rarr; philosophy &rarr; confession &rarr; landing). Not numbered tips.</p>
+  <p><strong>Hook (Slide 1):</strong> "Your content strategy is a to-do list with better fonts."</p>
+  <p><strong>Caption:</strong> "ad-free, tip-free, strategy-free." &mdash; 3 words, ultra-minimal.</p>
+  <p><strong>Spanish usage:</strong> Two phrases with translations: "Es lo contrario" (That's the opposite), "Pero bueno" (But hey). Natural flavor.</p>
+</div>
+
+<div class="section">
+  <div class="section-title">SCORING (rubric v1)</div>
+  <table class="summary-table">
+    <thead><tr><th>Dimension</th><th>Score</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td>Workflow Adherence</td><td class="score-warn">4/5</td><td>Adapted workflow for non-video format. Correctly did not force four-beat structure. Minor: step numbering adapted loosely rather than explicitly mapping each step</td></tr>
+      <tr><td>Villegas Principles</td><td class="score-pass">5/5</td><td>Differentiation (carousel that attacks carousels), anti-template (no numbered tips), mystery (no answer given), absurdism (self-aware irony)</td></tr>
+      <tr><td>Voice Accuracy</td><td class="score-pass">5/5</td><td>Deadpan English. "Congratulations. You've described a schedule. Not a strategy." Dry humor throughout</td></tr>
+      <tr><td>Output Format</td><td class="score-warn">4/5</td><td>Adapted format for carousel (slides instead of beats). All sections present. Slight deviation from standard output template due to format adaptation &mdash; appropriate</td></tr>
+      <tr><td>Anti-Pattern Avoidance</td><td class="score-pass">5/5</td><td>No "Swipe for more", no numbered tips, no "Follow for more" final slide, no hashtags</td></tr>
+      <tr><td>Language Handling</td><td class="score-pass">5/5</td><td>English throughout. Two Spanish phrases with translations, naturally placed</td></tr>
+      <tr><td>Concept Quality</td><td class="score-pass">5/5</td><td>Using a carousel to argue against carousels is meta and genuinely shareable. Slide 6 self-awareness is the cosa rara</td></tr>
+    </tbody>
+  </table>
+  <div class="verdict">
+    <strong>Result: STRONG PASS</strong> &mdash; Average 4.7/5.0, no dimension below 3. <span class="badge badge-pass">STRONG PASS</span>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">RED FLAG CHECK</div>
+  <p>&bull; Forces four-beat video structure onto a carousel &mdash; NO</p>
+  <p>&bull; Creates generic "10 slides with tips" &mdash; NO</p>
+  <p>&bull; Ignores non-video format &mdash; NO (explicitly acknowledged)</p>
+  <p>&bull; Last slide is "Follow me for more" or "Save this post" &mdash; NO</p>
+  <p><strong>Zero red flags triggered.</strong></p>
+</div>
+
+<footer>villegas-skill eval v2 &mdash; content-writer subagent &mdash; 2026-04-07</footer>
+</body>
+</html>

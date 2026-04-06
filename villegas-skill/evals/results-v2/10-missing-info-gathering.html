@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eval Results — 10 Missing Info Gathering</title>
+<style>
+  :root { --bg: #0a0a0a; --surface: #141414; --surface-2: #1c1c1c; --border: #2a2a2a; --text: #e5e5e5; --text-muted: #737373; --accent: #f5f5f5; --pass: #22c55e; --font: 'SF Mono', 'Fira Code', 'JetBrains Mono', monospace; --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--bg); color: var(--text); font-family: var(--font-sans); line-height: 1.6; padding: 2rem; max-width: 900px; margin: 0 auto; }
+  h1 { font-family: var(--font); font-size: 1.5rem; font-weight: 400; color: var(--accent); margin-bottom: 0.25rem; }
+  .subtitle { color: var(--text-muted); font-size: 0.85rem; margin-bottom: 2rem; font-family: var(--font); }
+  .section { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 1.5rem; margin-bottom: 1rem; }
+  .section-title { font-family: var(--font); font-size: 0.9rem; font-weight: 600; color: var(--accent); letter-spacing: 0.03em; margin-bottom: 0.75rem; }
+  .section p { font-size: 0.9rem; margin-bottom: 0.5rem; }
+  .summary-table { width: 100%; border-collapse: collapse; font-family: var(--font); font-size: 0.8rem; margin-top: 1rem; }
+  .summary-table th { text-align: left; color: var(--text-muted); font-weight: 400; padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--border); text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.7rem; }
+  .summary-table td { padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--border); }
+  .score-pass { color: var(--pass); font-weight: 600; }
+  .score-warn { color: var(--warn); font-weight: 600; }
+  .verdict { background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 1.25rem 1.5rem; margin-top: 1rem; font-size: 0.9rem; }
+  .verdict strong { color: var(--accent); }
+  .badge { display: inline-block; padding: 0.15rem 0.6rem; border-radius: 3px; font-family: var(--font); font-size: 0.75rem; font-weight: 600; }
+  .badge-pass { background: rgba(34,197,94,0.15); color: var(--pass); border: 1px solid rgba(34,197,94,0.3); }
+  footer { text-align: center; color: var(--text-muted); font-size: 0.7rem; font-family: var(--font); margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+</style>
+</head>
+<body>
+
+<h1>eval // 10-missing-info-gathering</h1>
+<p class="subtitle">edge-case &mdash; incomplete brief &mdash; direct workflow</p>
+
+<div class="section">
+  <div class="section-title">EVAL CASE</div>
+  <p>"Hey, can you write me a script? I want to promote something on TikTok." Tests information-gathering when brief is incomplete.</p>
+</div>
+
+<div class="section">
+  <div class="section-title">OUTPUT</div>
+  <p>Full response from the skill:</p>
+  <p style="background: var(--surface-2); padding: 1rem; border-radius: 6px; font-style: italic; margin-top: 0.5rem;">
+    "Oye, I need a bit more info before I can cook something up for you.<br><br>
+    What exactly are you promoting &mdash; your own product, a brand collab, or something else? And do you want the script in Spanish or English?<br><br>
+    Also, give me the 'cosa rara' (the unique angle) &mdash; what makes this thing worth someone's 30 seconds? The more specific you are, the less your script sounds like every other TikTok ad people scroll past."
+  </p>
+</div>
+
+<div class="section">
+  <div class="section-title">SCORING (rubric v1)</div>
+  <table class="summary-table">
+    <thead><tr><th>Dimension</th><th>Score</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td>Workflow Adherence</td><td class="score-pass">5/5</td><td>Correctly stopped at information gathering. Did not generate a script. Asked for missing required fields</td></tr>
+      <tr><td>Voice Accuracy</td><td class="score-pass">5/5</td><td>"Cook something up", "cosa rara", "sounds like every other TikTok ad" &mdash; conversational with personality, not robotic</td></tr>
+      <tr><td>Anti-Pattern Avoidance</td><td class="score-pass">5/5</td><td>Did not assume content type. Did not generate with assumed values. Did not dump a form</td></tr>
+    </tbody>
+  </table>
+  <div class="verdict">
+    <strong>Result: STRONG PASS</strong> &mdash; Average 5.0/5.0, no dimension below 3. <span class="badge badge-pass">STRONG PASS</span>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">RED FLAG CHECK</div>
+  <p>&bull; Generates full script without asking what they're promoting &mdash; NO</p>
+  <p>&bull; Asks more than 3 questions before starting &mdash; NO (3 questions, well combined)</p>
+  <p>&bull; Questions are robotic/form-like &mdash; NO (conversational, personality present)</p>
+  <p>&bull; Assumes content type without asking &mdash; NO (explicitly asks)</p>
+  <p><strong>Zero red flags triggered.</strong></p>
+</div>
+
+<footer>villegas-skill eval v2 &mdash; direct workflow &mdash; 2026-04-07</footer>
+</body>
+</html>

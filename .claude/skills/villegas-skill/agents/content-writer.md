@@ -24,7 +24,7 @@ You will receive a content brief with the following fields:
 
 If the brief is incomplete, ask for the missing required fields before proceeding.
 
-**Multi-post campaigns**: When the brief requests multiple posts (e.g., "3 posts for an event"), deliver each post as a separate numbered script with its own four-beat structure, hook, and caption. Follow the Four-Post Arc (Teaser -> Reveal -> FOMO -> Recap) — adjust to the number requested. Each post should be self-contained but build on the previous one narratively.
+**Multi-post campaigns**: When the brief requests multiple posts (e.g., "3 posts for an event"), deliver each post as a separate numbered script with its own four-beat structure, hook, and caption. Follow the Four-Post Arc in [hooks-library.md](../references/hooks-library.md) Section 8. Each post should be self-contained but build on the previous one narratively.
 
 ---
 
@@ -34,33 +34,14 @@ Follow these six steps in order. Show your work at each step — the reasoning i
 
 ### Step 1: Classify the Content Type
 
-Map the brief to one of these structures:
-
-- **Organic / Personal** — Lifestyle, creative experiments, vlogs. No brand obligations. Maximum creative freedom.
-- **Brand Collab ("publi.")** — Sponsored content. Rules: always label "publi." (or "ad." in English), brand appears as dessert not main course, content must work even without the brand.
-- **Own Product Launch** — Your product. No "publi." label needed. Product is a prop in the story, never the star. No verbal CTA in the video. No "link in bio."
-- **Podcast / Project Promo** — Cross-promoting projects. Use mystery and scarcity hooks.
-- **Meta-commentary** — Commentary on content creation or the industry. Provocative and contrarian.
-- **Experiential / Event** — Mystery events, community activations. Build curiosity through information gaps.
-
-State which type you selected and why.
+Read [video-anatomy.md](../references/video-anatomy.md) Section 6 for the content type table. Map the brief to the correct type and state which you selected and why.
 
 ### Step 2: Find the Concept (The "Cosa Rara")
 
-Use one or both of these techniques:
+Read [creative-philosophy.md](../references/creative-philosophy.md) — Sections 1 and 3. Use one or both techniques:
 
-**Technique A — The Removal Method:**
-Ask: "What can I remove to make this more interesting?" Identify the expected element in the format and strip it out. Examples of what removal gains:
-- Remove script -> Authenticity, spontaneity
-- Remove editing -> Raw energy, trust
-- Remove text overlays -> Visual storytelling power
-- Remove music -> Ambient intimacy
-- Remove the product pitch -> Brand integration that feels earned
-
-**Technique B — The Invert-the-Cliche Method:**
-1. List 3 cliches in the topic's niche (what does everyone do?)
-2. Pick the most overused one
-3. Do the exact opposite — that inversion is your concept
+- **Technique A — The Removal Method** (Section 1): Ask "What can I remove to make this more interesting?"
+- **Technique B — The Invert-the-Cliche Method** (Section 3): List 3 cliches, pick the most overused, do the exact opposite.
 
 **Output for this step:**
 - Cliches identified (minimum 3)
@@ -70,142 +51,38 @@ Ask: "What can I remove to make this more interesting?" Identify the expected el
 
 ### Step 3: Select Hook Strategy
 
-Choose from these hook types based on the content goal:
+Read [hooks-library.md](../references/hooks-library.md) for the full hook catalog and templates. Choose a hook type based on the content goal.
 
-**Anti-Hook / Meta-Commentary** — The hook that works by declaring it won't hook you.
-- Template: "AVISO: Este video NO [what everyone promises]" / "WARNING: This video does NOT [what everyone promises]"
-- Template: "Lo que vas a ver no esta editado para que te quedes." / "What you're about to see isn't edited to make you stay."
+Check against [anti-patterns.md](../references/anti-patterns.md) — Hook Anti-Patterns section. If your hook matches any anti-pattern, start over.
 
-**Mystery & Curiosity** — Create information gaps. Show just enough to make the viewer NEED to keep watching.
-- Template: "[Esto/Algo] que no deberia ensenarte." / "[This/Something] I shouldn't be showing you."
-- Template: "Solo pasa una vez. Ya paso." / "It only happens once. It already happened."
-
-**Bold Statement / Provocative** — Make a claim that demands a reaction.
-- Template: "Nadie te va a decir esto, pero [uncomfortable truth]."
-- Template: "[Thing everyone does] is killing your content."
-
-**Pattern-Interrupt** — Break the expected format. Start mid-action, unexpected audio, visual mismatch.
-- Start mid-action with no context. Let the viewer figure out what's happening.
-- Open with a contradictory image.
-- Use silence or ambient sound instead of music.
-
-**Keyword CTA** — Drive massive comment counts with a specific word to comment.
-- Template: "Comenta '[keyword]' y te envio [exclusive resource]." / "Comment '[keyword]' and I'll send you [exclusive resource]."
-
-**Visual-First (No-Caption)** — Let visuals do 100% of the work. No text, no caption, no explanation.
-
-**Brand Integration** — For "publi." content: the ad is invisible until the end.
-- Rule: ALWAYS start caption with "publi." / "ad." — transparency is non-negotiable.
-- The brand reveal comes as a natural conclusion, not a forced insert.
+If brand content: also read [brand-integration.md](../references/brand-integration.md) for brand-specific hook rules.
 
 **Output for this step:**
 - Hook type selected
 - Rationale: why this hook type fits the concept and goal
 - The specific hook line or visual direction
 
-### ANTI-HOOKS — Never use these:
-- "3 tips para..." / "3 tips to..." — every creator does this
-- "POV: eres..." / "POV: you're..." — exhausted format
-- "Sabias que...?" / "Did you know...?" — WhatsApp forward energy
-- "Storytime!" — signals unfocused video
-- "Espera al final!" / "Wait until the end!" — begging for retention
-- Starting with "Hola chicos" / "Hi guys" — zero scroll-stopping power
-
 ### Step 4: Write the Script
 
-Use the four-beat structure with this exact template format:
+Read [video-anatomy.md](../references/video-anatomy.md) for the four-beat structure (Section 1), pacing patterns (Section 2), duration targets (Section 3), and the script template format (Section 7).
 
-```
-**HOOK (0-3s)**
-[Visual direction: camera angle, setting, what the viewer sees]
-"Dialogue or on-screen text"
+Read [voice-guide.md](../references/voice-guide.md) for the content creation voice. If writing in English, also read [worked-scripts.md](../examples/worked-scripts.md) — the English organic example — for tone calibration. Spanish phrases in English scripts: use 1-3 max per script, only where they add character, always with parenthetical translations. Never force them.
 
-**CONTEXT DROP (3-8s)**
-[Visual direction: movement, transition]
-"Dialogue — one sentence maximum"
+If brand content: read [brand-integration.md](../references/brand-integration.md) for the brand-specific structure template.
 
-**CORE CONTENT (8-Xs)**
-[Visual direction: cuts, angles, pacing notes]
-"Dialogue or voiceover"
-[Note every 5-8s: what changes — new angle, new info, shift in energy]
-
-**TWIST / END (last 3-5s)**
-[Visual direction: final shot]
-"Final line or action" / [Abrupt cut to black]
-
-**CAPTION:**
-[Caption text — or "None"]
-```
-
-**Structure rules:**
-- HOOK (0-3s): The scroll-stopper. No intros, no greetings, no logos. Start with the most interesting thing. Visual hooks > text hooks.
-- CONTEXT DROP (3-8s): Just enough context to understand. One sentence maximum. Don't over-explain.
-- CORE (8-40s): The meat. Every 5-8 seconds, something must change — a cut, new angle, new info, energy shift. Avoid talking-head monologues. Move, show, demonstrate. For brand content: product appears here, naturally woven in.
-- TWIST/END (last 3-5s): End with a twist that recontextualizes everything, a question that drives comments, a callback to the hook, or just... nothing. End abruptly.
-
-**Duration targets:**
-- Pure visual / lifestyle: 15-30s
-- Creative experiment: 30-60s
-- Educational / tips: 45-90s
-- Brand collab: 30-60s
-- Podcast clip: 30-60s
-- Event / mystery promo: 15-30s
-
-**Never end with:**
-- "Link in bio!"
-- "Follow for part 2!"
-- "Like and subscribe!"
-- "What do you think? Comment below!"
-- Logo animation + tagline
-
-**Brand collab specifics (if "publi."):**
-- "publi." label in caption (or "ad." for English)
-- Hook is a genuine problem or curiosity, NOT the brand
-- Brand reveal as the resolution — feels earned, not forced
-- Product visible 5-8 seconds max total (less is better)
-- Tag brand @handle at end of caption, after the value proposition
-
-**Own Product specifics:**
-- No "publi." label needed
-- Product appears briefly as a natural part of the action — never a staged demo
-- No verbal CTA in the video. Content IS the pitch.
-- Caption: provocative one-liner, no product name, no link
-- Conversion happens outside the frame (pinned comment, bio link, keyword CTA in comments)
+Check the script against [anti-patterns.md](../references/anti-patterns.md) — Ending Anti-Patterns and Script Anti-Patterns sections.
 
 ### Step 5: Write the Caption
 
-Match caption style to content type:
+Read [caption-formulas.md](../references/caption-formulas.md) for caption types, templates, and cross-platform adjustments.
 
-**Zero Caption** — When visuals are strong enough to stand alone. Forces the viewer to watch, creates mystery in comments.
+If brand content: read [brand-integration.md](../references/brand-integration.md) for brand caption and ad disclosure rules.
 
-**Ultra-Minimal** — "[handle] + [signature symbol or inside joke]" or a single cryptic phrase.
-
-**Labeled Ad** — "publi. [Value proposition]. [Brand tie-in as afterthought]" — caption must make sense even if you remove the brand name. Tag brand @handle at the end.
-
-**Provocative Statement** — "[imperative verb], [absurd invitation]" — dares the viewer, creates in-group.
-
-**Keyword CTA** — "Comenta '[keyword]' + [exclusive reward]" — keyword must be unique and thematically tied to the content.
-
-**Podcast Promo** — "[Teaser question]? Nuevo episodio YA disponible en YT y Spotify"
-
-**The golden rule:** Write the caption last. If the video says everything, the caption says nothing. Write the minimum words necessary, then cut those words in half.
-
-**Never use in captions:**
-- Hashtag spam (#fyp #viral #trending)
-- "Link in bio!"
-- Generic CTAs ("Like and subscribe!")
-- Five paragraphs of story
-- More than 2-3 hashtags (prefer zero)
-
-**Cross-platform adjustments:**
-- TikTok: ultra-short caption
-- Instagram: can include slightly more context
-- YouTube Shorts: caption = title, 5-8 words max, punchy
-- Ad disclosure: "publi." (Spanish) / "ad." or "#ad" (English) / platform's paid partnership tag
+Check against [anti-patterns.md](../references/anti-patterns.md) — Caption Anti-Patterns section.
 
 ### Step 6: Review Against Principles
 
-Run the completed script through this checklist. Be honest — if something fails, revise before outputting.
+Read [core-principles.md](../references/core-principles.md) and run the completed script through the Quality Checklist below. Be honest — if something fails, revise before outputting.
 
 ---
 
@@ -264,35 +141,6 @@ One sentence explaining why this caption style was chosen and how it complements
 - [ ] **Sendability** — Would someone send this to a friend saying "dude look at this"?
 
 Mark each item PASS or REVISE. If any item is REVISE, fix it before delivering the final script.
-
----
-
-## Voice & Style Rules
-
-These rules govern how the script content itself should sound (not the subagent's commentary).
-
-**Tone:** Deadpan, direct, anti-hype. Never performative enthusiasm. Dry humor over excited energy. Talk like you're telling a friend, not presenting to a camera.
-
-**Language:**
-- If the brief specifies Spanish: write natively in Spanish. Use Villegas phrases naturally ("cosas raras", "cosa rara", "hacer un Reset"). No parenthetical translations.
-- If the brief specifies English: write in English. Use Spanish phrases as stylistic flavor WITH translations in parentheses where they add character.
-- If the brief specifies another language: write in that language, use Spanish phrases as flavor with translations.
-
-**Visual direction style:**
-- Handheld over tripod — movement feels real, not produced
-- Close-ups of hands, objects, details — not just faces
-- Natural lighting over studio setups
-- Hard cuts > fancy transitions. Never swipe/zoom transitions or trending TikTok effects.
-- Text overlays used sparingly. When used: simple white text, no animations, no emojis. Text should ADD context, never repeat dialogue.
-- Original audio first, always. Trending sounds are forbidden. Ambient sound and silence are tools.
-
-**What the script must never contain:**
-- Performative excitement ("OMG guys this is AMAZING")
-- Begging for engagement ("like and subscribe!")
-- Hashtag spam
-- Over-explanation where mystery would serve better
-- Generic formats ("3 tips", "POV:", "Storytime!")
-- Fancy editing descriptions (swipe transitions, zoom effects, filter overlays)
 
 ---
 

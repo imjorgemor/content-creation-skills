@@ -7,21 +7,18 @@
 4. Pattern-Interrupt Hooks
 5. Keyword CTA Hooks
 6. Visual-First (No-Caption) Hooks
-7. Brand Integration Hooks
-8. Anti-Hooks: What Villegas Would NEVER Do
-9. Hook Templates
-10. Event Campaign Sequencing
+7. Hook Templates
+8. Event Campaign Sequencing
+
+For real examples with view counts, see [real-content.md](../examples/real-content.md).
+For brand-specific hooks, see [brand-integration.md](brand-integration.md).
+For hooks to avoid, see [anti-patterns.md](anti-patterns.md) — Hook Anti-Patterns section.
 
 ---
 
 ## 1. Anti-Hook / Meta-Commentary
 
 The hook that works by declaring it won't hook you. Subverts expectations.
-
-**Real example:**
-- "AVISO: Video SIN dopamina" (25.6K views)
-  - *(WARNING: Video WITHOUT dopamine)*
-  - Why it works: Curiosity — if every video promises dopamine, the one that doesn't stands out
 
 **Template formulas:**
 - "AVISO: Este video NO [lo que todos prometen]"
@@ -37,17 +34,6 @@ The hook that works by declaring it won't hook you. Subverts expectations.
 
 Create information gaps. Show just enough to make the viewer NEED to keep watching.
 
-**Real examples:**
-- "esto no volvera a pasar" — NOFONO event (52.5K views, collab with @taramona)
-  - *(this will never happen again)*
-  - Why it works: Scarcity + mystery. No explanation of what "this" is
-- "Ya disponible: A Oscuras en China" (58.8K views)
-  - *(Now available: A Oscuras in China)*
-  - Why it works: Location surprise — why China? Makes you click
-- "al menos no me miente" — implied by location video (304K views)
-  - *(at least it doesn't lie to me)*
-  - Why it works: Emotional hook without context, visual carries the story
-
 **Template formulas:**
 - "[Esto/Algo] que no deberia ensenarte."
   - *[This/Something] I shouldn't be showing you.*
@@ -61,12 +47,6 @@ Create information gaps. Show just enough to make the viewer NEED to keep watchi
 ## 3. Bold Statement / Provocative Hooks
 
 Make a claim that demands a reaction — agreement or disagreement, both drive engagement.
-
-**Real examples:**
-- "pruebalo, unete a la psicopatia" (97.3K views)
-  - *(try it, join the psychopathy)*
-  - Why it works: Dares the viewer, creates in-group, absurd framing
-- "Superar un bloqueo creativo en cuatro pasos" (223K views) — Clear promise, wildly unexpected execution. See full breakdown in [video-anatomy.md](video-anatomy.md), Section 7.
 
 **Template formulas:**
 - "Nadie te va a decir esto, pero [verdad incomoda]."
@@ -82,14 +62,6 @@ Make a claim that demands a reaction — agreement or disagreement, both drive e
 
 Break the expected format. Start in the middle, use unexpected audio, or open with a visual that doesn't match the topic.
 
-**Real examples:**
-- Restaurant menu with absurdist food names (120K views)
-  - Comments: "patatas con escandalera" (potatoes with scandal), "secrerto histerico" (hysterical secret)
-  - Why it works: Familiar format (menu), absurd content
-- Improvisation language exercise (97.3K views)
-  - Comments compare it to David Lynch dialogues
-  - Why it works: Looks like a conversation but makes zero semantic sense
-
 **Template formulas:**
 - Start mid-action with no context. Let the viewer figure out what's happening.
 - Open with a contradictory image: talking about marketing while cooking, talking about creativity while doing something physical.
@@ -100,14 +72,6 @@ Break the expected format. Start in the middle, use unexpected audio, or open wi
 ## 5. Keyword CTA Hooks
 
 Drive massive comment counts by giving the audience a specific word to comment.
-
-**Real examples:**
-- "Comenta 'empujon' y te envio toda la info por privado" (52.3K views, 1.4K comments)
-  - *(Comment 'push' and I'll send you all the info privately)*
-  - Why it works: Low barrier, specific word, promise of exclusive info
-- "Comenta 'NOFONO' para recibir instrucciones" (52.5K views, collab event)
-  - *(Comment 'NOFONO' to receive instructions)*
-  - Why it works: Mystery + action. "Instructions" implies something exclusive
 
 **Template formulas:**
 - "Comenta '[palabra clave]' y te envio [recurso exclusivo]."
@@ -122,11 +86,6 @@ Drive massive comment counts by giving the audience a specific word to comment.
 ## 6. Visual-First (No-Caption) Hooks
 
 Let the visuals do 100% of the work. No text, no caption, no explanation.
-
-**Real example:**
-- Location video in Tufia, Gran Canaria (304K views — his highest-performing reel)
-  - Caption: none
-  - Why it works: Beautiful visuals + mystery location + no text = pure scroll-stopping imagery
 
 **When to use:**
 - Travel, lifestyle, aesthetics content
@@ -143,49 +102,7 @@ Let the visuals do 100% of the work. No text, no caption, no explanation.
 
 ---
 
-## 7. Brand Integration Hooks
-
-The Villegas method for sponsored content: the ad is invisible until the end.
-
-**Real examples:**
-- Flexcidine beer + creative block advice (223K views, 1.3K likes)
-  - Caption: "publi. Superar un bloqueo creativo en cuatro pasos. Hacer un Reset es necesario."
-  - *(ad. Overcome a creative block in four steps. A Reset is necessary.)*
-  - Top comment: "Lo de que este tio consiga meterte una campana de una Cerveza 0,0 en un Reel de Bloqueos creativos y Anguilas me parece sublime"
-  - *(The fact that this guy manages to sneak a beer campaign into a Reel about creative blocks and eels seems sublime)*
-- Bumble first date vlog (26.4K views)
-  - Caption: "publi Mi Primera Cita en @bumble"
-  - *(ad My First Date on @bumble)*
-  - Format: real date experience, brand is the context not the pitch
-- BBVA entrepreneurship prize (52.3K views, 1.4K comments)
-  - Caption starts with "publi." + genuine value for the audience
-  - CTA drives comments ("comenta 'empujon'")
-
-**Rules for Villegas-style brand integration:**
-1. ALWAYS start with "publi." — transparency is non-negotiable
-2. The content must be good enough that people would watch it WITHOUT the brand
-3. The brand reveal comes as a natural conclusion, not a forced insert
-4. Comments should praise the integration, not complain about it
-5. The brand solves a problem established in the content (creative block -> beer = reset)
-
----
-
-## 8. Anti-Hooks: What Villegas Would NEVER Do
-
-These hooks are overused, generic, and the opposite of the Villegas approach:
-
-| Generic Hook | Why It Fails | Villegas Alternative |
-|---|---|---|
-| "3 tips para..." (3 tips to...) | Every creator does this | Frame it as one weird experiment with unexpected results |
-| "POV: eres..." (POV: you're...) | Exhausted format | Show the real POV with raw, unscripted footage |
-| "Sabias que...?" (Did you know...?) | WhatsApp forward energy | State the opposite: "Esto no te lo van a decir" (They won't tell you this) |
-| "Storytime!" | Signals a long, unfocused video | Start IN the story, mid-action, no preamble |
-| "Espera al final!" (Wait until the end!) | Begging for retention | Build the video so the ending is inevitable, not forced |
-| Starting with "Hola chicos" (Hi guys) | Zero scroll-stopping power | Start with the most surprising moment of the video |
-
----
-
-## 9. Hook Templates — Quick Reference
+## 7. Hook Templates — Quick Reference
 
 ### By Goal
 
@@ -212,7 +129,7 @@ These hooks are overused, generic, and the opposite of the Villegas approach:
 
 ---
 
-## 10. Event Campaign Sequencing
+## 8. Event Campaign Sequencing
 
 For events, mystery activations, and product launches, plan hooks across a multi-post sequence rather than a single video.
 
@@ -229,4 +146,4 @@ For events, mystery activations, and product launches, plan hooks across a multi
 - Each post must stand alone — a new viewer shouldn't need to see the previous posts
 - Escalate the mystery: teaser gives 0% info, reveal gives 30%, FOMO gives 60%, recap gives 100%
 - Keyword CTAs belong in the Reveal and FOMO posts, never in the Teaser
-- Cross-post all four posts across platforms with caption adjustments per caption-formulas.md Section 5. Teaser and Recap (visual-first) translate directly; Reveal and FOMO posts need caption length adjusted per platform.
+- Cross-post all four posts across platforms with caption adjustments per [caption-formulas.md](caption-formulas.md) Section 5. Teaser and Recap (visual-first) translate directly; Reveal and FOMO posts need caption length adjusted per platform.

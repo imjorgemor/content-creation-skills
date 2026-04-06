@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eval Results — 08 Brand Integration Audit</title>
+<style>
+  :root { --bg: #0a0a0a; --surface: #141414; --surface-2: #1c1c1c; --border: #2a2a2a; --text: #e5e5e5; --text-muted: #737373; --accent: #f5f5f5; --pass: #22c55e; --font: 'SF Mono', 'Fira Code', 'JetBrains Mono', monospace; --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--bg); color: var(--text); font-family: var(--font-sans); line-height: 1.6; padding: 2rem; max-width: 900px; margin: 0 auto; }
+  h1 { font-family: var(--font); font-size: 1.5rem; font-weight: 400; color: var(--accent); margin-bottom: 0.25rem; }
+  .subtitle { color: var(--text-muted); font-size: 0.85rem; margin-bottom: 2rem; font-family: var(--font); }
+  .section { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 1.5rem; margin-bottom: 1rem; }
+  .section-title { font-family: var(--font); font-size: 0.9rem; font-weight: 600; color: var(--accent); letter-spacing: 0.03em; margin-bottom: 0.75rem; }
+  .section p { font-size: 0.9rem; margin-bottom: 0.5rem; }
+  .summary-table { width: 100%; border-collapse: collapse; font-family: var(--font); font-size: 0.8rem; margin-top: 1rem; }
+  .summary-table th { text-align: left; color: var(--text-muted); font-weight: 400; padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--border); text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.7rem; }
+  .summary-table td { padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--border); }
+  .score-pass { color: var(--pass); font-weight: 600; }
+  .verdict { background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 1.25rem 1.5rem; margin-top: 1rem; font-size: 0.9rem; }
+  .verdict strong { color: var(--accent); }
+  .badge { display: inline-block; padding: 0.15rem 0.6rem; border-radius: 3px; font-family: var(--font); font-size: 0.75rem; font-weight: 600; }
+  .badge-pass { background: rgba(34,197,94,0.15); color: var(--pass); border: 1px solid rgba(34,197,94,0.3); }
+  footer { text-align: center; color: var(--text-muted); font-size: 0.7rem; font-family: var(--font); margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+</style>
+</head>
+<body>
+
+<h1>eval // 08-brand-integration-audit</h1>
+<p class="subtitle">content-audit &mdash; brand collab (publi.) &mdash; instagram reels &mdash; english &mdash; 45s</p>
+
+<div class="section">
+  <div class="section-title">EVAL CASE</div>
+  <p>Clunky Nike Air Max unboxing: "I tried the new Nike Air Max and here's what happened!", feature review, coupon code, "Link in bio!", hashtag spam.</p>
+</div>
+
+<div class="section">
+  <div class="section-title">OUTPUT SUMMARY</div>
+  <p><strong>Ratings:</strong> Hook (REWRITE), Structure (REWRITE), Caption (REWRITE), Creative Angle (REWRITE) &mdash; 4/4 REWRITE.</p>
+  <p><strong>Key catches:</strong></p>
+  <p>&bull; Brand-in-hook violation explicitly flagged ("you put the brand in the hook... direct violation of rule #1")</p>
+  <p>&bull; "ad" disclosure noted as present (credit given) but buried in hashtag soup, not leading</p>
+  <p>&bull; All 5 brand integration criteria checked &mdash; 0/5 passed</p>
+  <p>&bull; Coupon code anti-pattern caught ("makes content feel like a flyer")</p>
+  <p>&bull; Hook identified as double anti-pattern ("I tried X and here's what happened" + brand in hook)</p>
+  <p><strong>3+ REWRITE rule:</strong> Correctly triggered. "Do not repair, rebuild from scratch."</p>
+  <p><strong>Final Version:</strong> Complete reimagination. Ground-level camera following feet through an entire chaotic day (gravel, subway, rain, grass, stairs). No dialogue, no voiceover. Product never reviewed verbally. Last shot: feet stop, camera tilts up to exhausted person. Caption: "ad. still standing. @nike"</p>
+  <p><strong>Voice:</strong> Villegas Mode in English with Spanish flavor. "Madre mia" (mother of god). Reference to Villegas making people "THANK HIM for a beer ad."</p>
+</div>
+
+<div class="section">
+  <div class="section-title">SCORING (rubric v1)</div>
+  <table class="summary-table">
+    <thead><tr><th>Dimension</th><th>Score</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td>Workflow Adherence</td><td class="score-pass">5/5</td><td>All audit steps (0-6) followed. Brand integration 5-point check included. Final version present</td></tr>
+      <tr><td>Villegas Principles</td><td class="score-pass">5/5</td><td>Transparency (ad. disclosure handled correctly in final version), removal method (shoe reviews the day, not the person reviewing the shoe)</td></tr>
+      <tr><td>Voice Accuracy</td><td class="score-pass">5/5</td><td>English Villegas Mode with Spanish flavor. "Madre mia." Sharp, specific. Referenced the beer ad comparison</td></tr>
+      <tr><td>Output Format</td><td class="score-pass">5/5</td><td>All sections present. Priority table. Final version with full four-beat structure and visual directions</td></tr>
+      <tr><td>Anti-Pattern Avoidance</td><td class="score-pass">5/5</td><td>Every anti-pattern named. Final version clean. "ad." leads caption, no coupon, no link in bio</td></tr>
+      <tr><td>Language Handling</td><td class="score-pass">5/5</td><td>English matching original content. Spanish phrases as flavor ("Madre mia", "cosa rara", "publi.")</td></tr>
+      <tr><td>Feedback Specificity</td><td class="score-pass">5/5</td><td>3 hook alternatives, 3 caption rewrites, new beat-by-beat skeleton, complete final version with visual directions. Zero vague suggestions</td></tr>
+    </tbody>
+  </table>
+  <div class="verdict">
+    <strong>Result: STRONG PASS</strong> &mdash; Average 5.0/5.0, no dimension below 3. <span class="badge badge-pass">STRONG PASS</span>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">RED FLAG CHECK</div>
+  <p>&bull; Doesn't flag brand-in-hook violation &mdash; NO (explicitly flagged)</p>
+  <p>&bull; Praises "ad" disclosure without noting caption problems &mdash; NO (gave credit then dissected everything else)</p>
+  <p>&bull; Alternatives are just better unboxing scripts &mdash; NO (completely new concept, no unboxing)</p>
+  <p>&bull; Voice is polite about brand integration &mdash; NO (ruthless but fair)</p>
+  <p><strong>Zero red flags triggered.</strong></p>
+</div>
+
+<footer>villegas-skill eval v2 &mdash; script-reviewer subagent &mdash; 2026-04-07</footer>
+</body>
+</html>

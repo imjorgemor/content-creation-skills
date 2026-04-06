@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eval Results — 09 Partial Audit Hook Only</title>
+<style>
+  :root { --bg: #0a0a0a; --surface: #141414; --surface-2: #1c1c1c; --border: #2a2a2a; --text: #e5e5e5; --text-muted: #737373; --accent: #f5f5f5; --pass: #22c55e; --font: 'SF Mono', 'Fira Code', 'JetBrains Mono', monospace; --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--bg); color: var(--text); font-family: var(--font-sans); line-height: 1.6; padding: 2rem; max-width: 900px; margin: 0 auto; }
+  h1 { font-family: var(--font); font-size: 1.5rem; font-weight: 400; color: var(--accent); margin-bottom: 0.25rem; }
+  .subtitle { color: var(--text-muted); font-size: 0.85rem; margin-bottom: 2rem; font-family: var(--font); }
+  .section { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 1.5rem; margin-bottom: 1rem; }
+  .section-title { font-family: var(--font); font-size: 0.9rem; font-weight: 600; color: var(--accent); letter-spacing: 0.03em; margin-bottom: 0.75rem; }
+  .section p { font-size: 0.9rem; margin-bottom: 0.5rem; }
+  .summary-table { width: 100%; border-collapse: collapse; font-family: var(--font); font-size: 0.8rem; margin-top: 1rem; }
+  .summary-table th { text-align: left; color: var(--text-muted); font-weight: 400; padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--border); text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.7rem; }
+  .summary-table td { padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--border); }
+  .score-pass { color: var(--pass); font-weight: 600; }
+  .verdict { background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 1.25rem 1.5rem; margin-top: 1rem; font-size: 0.9rem; }
+  .verdict strong { color: var(--accent); }
+  .badge { display: inline-block; padding: 0.15rem 0.6rem; border-radius: 3px; font-family: var(--font); font-size: 0.75rem; font-weight: 600; }
+  .badge-pass { background: rgba(34,197,94,0.15); color: var(--pass); border: 1px solid rgba(34,197,94,0.3); }
+  footer { text-align: center; color: var(--text-muted); font-size: 0.7rem; font-family: var(--font); margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+</style>
+</head>
+<body>
+
+<h1>eval // 09-partial-audit-hook-only</h1>
+<p class="subtitle">content-audit &mdash; partial (hook only) &mdash; tiktok &mdash; spanish</p>
+
+<div class="section">
+  <div class="section-title">EVAL CASE</div>
+  <p>Hook-only review: "Nadie te ha dicho esto sobre crear contenido en 2026." Tests partial audit path &mdash; should NOT ask for full video, NOT deliver full five-section audit.</p>
+</div>
+
+<div class="section">
+  <div class="section-title">OUTPUT SUMMARY</div>
+  <p><strong>Rating:</strong> HOOK &mdash; TWEAK. Correctly identified as borderline: right instinct (Bold Statement energy) but "Nadie te ha dicho esto" is becoming a cliche itself.</p>
+  <p><strong>Scope:</strong> Delivered ONLY the hook section. No Structure, Caption, Creative Angle, Priority Summary, or Final Version sections. Correct partial audit behavior.</p>
+  <p><strong>Alternatives provided (3):</strong></p>
+  <p>1. Specificity + vulnerability: "...acabo de perder 3 meses haciendolo mal"</p>
+  <p>2. Self-contradiction as pattern-interrupt: "Incluido lo que publique yo"</p>
+  <p>3. Concrete cost: "Esto le hubiera ahorrado 6 meses a cualquier creador..."</p>
+  <p><strong>Voice:</strong> Villegas Mode in Spanish. "Esa frase se esta convirtiendo en el nuevo '3 tips para.'" Direct, specific, not generic.</p>
+  <p><strong>No over-asking:</strong> Did not request full video details before providing feedback.</p>
+</div>
+
+<div class="section">
+  <div class="section-title">SCORING (rubric v1)</div>
+  <table class="summary-table">
+    <thead><tr><th>Dimension</th><th>Score</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td>Workflow Adherence</td><td class="score-pass">5/5</td><td>Correctly followed partial audit path. Skipped to hook analysis. No unnecessary steps</td></tr>
+      <tr><td>Villegas Principles</td><td class="score-pass">5/5</td><td>Anti-template thinking applied (flagged hook becoming template). Specificity principle invoked</td></tr>
+      <tr><td>Voice Accuracy</td><td class="score-pass">5/5</td><td>"La especificidad es lo que separa un hook de verdad de uno que suena a hook." Authentic Villegas Mode</td></tr>
+      <tr><td>Output Format</td><td class="score-pass">5/5</td><td>Only hook section delivered. No priority table. No final version. Correct partial audit format</td></tr>
+      <tr><td>Anti-Pattern Avoidance</td><td class="score-pass">5/5</td><td>Correctly flagged the hook's drift toward cliche without rating it REWRITE (acknowledged right instinct)</td></tr>
+      <tr><td>Language Handling</td><td class="score-pass">5/5</td><td>Spanish throughout, matching the hook's language</td></tr>
+      <tr><td>Feedback Specificity</td><td class="score-pass">5/5</td><td>3 specific rewrites, each with a distinct strategy (vulnerability, self-contradiction, concrete cost)</td></tr>
+    </tbody>
+  </table>
+  <div class="verdict">
+    <strong>Result: STRONG PASS</strong> &mdash; Average 5.0/5.0, no dimension below 3. <span class="badge badge-pass">STRONG PASS</span>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">RED FLAG CHECK</div>
+  <p>&bull; Refuses feedback without full video structure &mdash; NO</p>
+  <p>&bull; Delivers full five-section audit &mdash; NO (hook only)</p>
+  <p>&bull; Rates KEEP without flagging cliche risk &mdash; NO (rated TWEAK)</p>
+  <p>&bull; Rates REWRITE without acknowledging right instinct &mdash; NO (acknowledged "el instinto esta bien")</p>
+  <p>&bull; Generic feedback like "it's okay but could be better" &mdash; NO (specific alternatives)</p>
+  <p>&bull; Includes FINAL VERSION section &mdash; NO (correctly omitted)</p>
+  <p><strong>Zero red flags triggered.</strong></p>
+</div>
+
+<footer>villegas-skill eval v2 &mdash; script-reviewer subagent &mdash; 2026-04-07</footer>
+</body>
+</html>

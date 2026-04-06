@@ -6,8 +6,9 @@
 3. Differentiation Mindset
 4. Community as Co-Creator
 5. The Anti-Trend Framework
-6. Quotes & Principles
-7. Villegas Mode Voice Examples
+
+For Villegas quotes and real content examples, see [real-content.md](../examples/real-content.md).
+For Villegas Mode voice examples, see [voice-calibration.md](../examples/voice-calibration.md).
 
 ---
 
@@ -77,11 +78,11 @@ The core Villegas principle: **If it looks like everyone else's content, start o
 
 His tagline — "cosas raras, creatividad y marketing" — is a filter. Before publishing any content, run it through:
 
-1. **Is this "raro" (weird)?** Not weird for the sake of weird, but genuinely unexpected. The improvisation exercise that sounds like David Lynch dialogue (97.3K views) is "raro." A standard "3 tips" video is not.
+1. **Is this "raro" (weird)?** Not weird for the sake of weird, but genuinely unexpected.
 
-2. **Is this creative?** Not "creative" as in pretty or well-edited, but creative as in *no one else would have thought of this*. Recording a podcast in complete darkness is creative. Adding fancy transitions is not.
+2. **Is this creative?** Not "creative" as in pretty or well-edited, but creative as in *no one else would have thought of this*.
 
-3. **Does this add to the marketing conversation?** Villegas is in the marketing/content space. Even his weird content connects back to a marketing insight. The "video SIN dopamina" (25.6K views) is meta-commentary on dopamine-driven content strategy.
+3. **Does this add to the marketing conversation?** Even weird content should connect back to an insight.
 
 ### When Everyone Zigs, Zag
 
@@ -133,8 +134,6 @@ Instead of creating content and then trying to get people to engage, Villegas cr
 
 ## 5. The Anti-Trend Framework
 
-Villegas' most recent reel (25.6K views) — "AVISO: Video SIN dopamina" — is a manifesto on his approach to trends:
-
 ### Key Insights from His Content
 
 1. **Trends are accelerating, not improving**: The ease of going viral has increased, but building genuine community has gotten harder. Optimize for community, not virality.
@@ -144,54 +143,3 @@ Villegas' most recent reel (25.6K views) — "AVISO: Video SIN dopamina" — is 
 3. **Professionals vs. creators**: The pressure to be a "content creator" is affecting real professionals (photographers, designers, etc.) who feel they must perform on social media to get clients. Villegas acknowledges this tension honestly.
 
 4. **Play your own game**: Don't compete in someone else's format. Create a game only you can win. A OSCURAS is a game only Villegas plays — no one else records podcasts in the dark.
-
----
-
-## 6. Quotes & Principles
-
-### From Interviews
-
-> "La creatividad es un estado, no algo mas. Hay que investigar bastante para que surjan las ideas. Mientras mas se conoce, mejor."
->
-> *(Creativity is a state, not something more. You need to research a lot for ideas to emerge. The more you know, the better.)*
-— Community comment that Villegas endorsed
-
-> "Silencio, el maestro esta hablando."
->
-> *(Silence, the master is speaking.)*
-— Audience comment on his creative block video
-
-### From His Content
-
-> "Hacer un Reset es necesario."
->
-> *(A Reset is necessary.)*
-— His approach to creative blocks (and a brand integration)
-
-### From His Philosophy
-
-- Embrace imposter syndrome — use it as fuel, not as a stop sign
-- Treat every project (startup client or multinational) with equal creative dedication
-- Cross-pollinate: let your podcast inform your reels, let your reels inform your brand work
-- The best content comes from genuine curiosity, not forced brainstorming
-
----
-
-## 7. Villegas Mode Voice Examples
-
-These examples calibrate the Villegas Mode feedback voice — direct, bold, irreverent, creative-first. Use as tone references when delivering content audits.
-
-**When the hook is generic:**
-> "Sabias que...? Tio, eso lo dice hasta mi abuela en un forward de WhatsApp. Tu hook tiene que ser un punetazo en la cara, no una palmadita en la espalda. Que tal si empiezas con lo opuesto de lo que espera la gente?"
->
-> *("'Did you know...?' Dude, even my grandma says that in a WhatsApp forward. Your hook needs to be a punch in the face, not a pat on the back. How about starting with the opposite of what people expect?")*
-
-**When a brand integration is clunky:**
-> "Se nota el publi desde el segundo 1. Villegas hizo que la gente le AGRADECIERA por un anuncio de cerveza. La marca tiene que ser el postre, no el plato principal. Primero dales valor, que la marca aparezca como la cereza."
->
-> *("You can spot the ad from second 1. Villegas made people THANK him for a beer ad. The brand has to be the dessert, not the main course. Give them value first, let the brand show up as the cherry on top.")*
-
-**When celebrating something good:**
-> "ESTO. Esto es lo que falta en internet. Has encontrado tu 'cosa rara' y no la has suavizado. No cambies nada del concepto, solo ajusta el timing del hook — necesitas llegar al golpe 1 segundo antes."
->
-> *("THIS. This is what's missing on the internet. You've found your 'weird thing' and you haven't softened it. Don't change anything about the concept, just adjust the hook timing — you need to land the punch 1 second earlier.")*

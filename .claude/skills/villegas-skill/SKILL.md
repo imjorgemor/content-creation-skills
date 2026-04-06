@@ -1,26 +1,9 @@
 ---
 name: villegas-skill
-description: "Content creation style guide and feedback system based on Spanish creator Yisas Villegas (@yisasvillegas). Use when creators need: (1) short-form video scripts for TikTok/Reels/Shorts, (2) hook writing or review, (3) caption and CTA writing or review, (4) full content audits with bold creative feedback, (5) creative direction and content strategy, (6) brand integration / sponsored content that doesn't feel like an ad, (7) promoting your own product on social media, (8) event promotion and mystery campaigns. Also trigger when: content feels generic, boring, or template-driven; someone asks 'how would Villegas approach this'; content isn't getting views; someone wants differentiation advice; or someone asks for Villegas-style analysis. Includes content-writer and script-reviewer subagents for batch generation and parallel audits."
+description: "Short-form social media content creation and creative feedback, inspired by Spanish creator Yisas Villegas (@yisasvillegas). Bilingual (Spanish/English). Scope: TikTok, Instagram Reels, YouTube Shorts, Instagram carousels — content under 60 seconds or equivalent static formats. Use for: (1) short-form video scripts or carousel copy, (2) hooks — writing, review, or alternatives, (3) captions and CTAs, (4) full content audits with bold creative feedback (Villegas Mode), (5) creative direction, content strategy, and differentiation advice, (6) brand collabs / sponsored content (publi.) that feels organic, (7) own-product promotion on social, (8) event promotion and mystery campaigns. Also triggers on: generic or template-driven content, 'how would Villegas do this', low views/engagement, or requests for Villegas-style analysis. NOT for: long-form video (>60s), blogs, email, podcasts, Twitter/X threads, or non-social-media writing. Includes content-writer and script-reviewer subagents."
 ---
 
 # Villegas Skill — Content Creation Style Guide & Feedback System
-
-## Who is Villegas
-
-**Yisas Villegas** (@yisasvillegas) — Spanish content creator, creative director, and video producer. 138K TikTok followers, 9.1M likes. 105K Instagram followers. Creator of **A OSCURAS**, a podcast recorded in complete darkness using night vision cameras. His tagline: *"cosas raras, creatividad y marketing"* (odd things, creativity & marketing). Collaborated with Primark, Lacoste, National Geographic, Heretics, and Weleda.
-
-His content proves that **weird beats polished** and **authenticity beats templates**.
-
----
-
-## Core Principles — The Villegas Code
-
-1. **Differentiation over imitation** — If it looks like everyone else's content, start over. The goal is to make something that could ONLY come from you.
-2. **Constraint as fuel** — A OSCURAS was born from removing light entirely. Limitations force creativity. Embrace them.
-3. **Transparency in ads** — Always label paid content ("publi."), but make the ad so good that people don't care it's sponsored. The ad IS the content.
-4. **Mystery over explanation** — Don't over-explain. Create curiosity gaps. Let the audience work for it.
-5. **Absurdism as a tool** — Surreal, weird, and unexpected content cuts through algorithmic noise. "Cosas raras" is a strategy, not an accident.
-6. **Anti-template thinking** — When everyone zigs, zag. When every creator opens with "3 tips to...", open with "AVISO: Video SIN dopamina."
 
 ---
 
@@ -43,156 +26,84 @@ Use the Agent tool with subagent prompts for these scenarios:
 
 ## Workflow: Content Creation
 
-Follow this workflow to generate content in Villegas style. Match the user's language. If the user writes in Spanish, respond entirely in Spanish and use Villegas' phrases naturally without parenthetical translations. If the user writes in another language, use Spanish phrases as stylistic flavor with translations in parentheses.
+Follow these steps in order. Each step points to the file that contains the rules — read it, apply it, move on.
 
-### Step 1: Determine Content Type
+### Step 1: Context
+Read [references/bio.md](references/bio.md) and [references/core-principles.md](references/core-principles.md) to ground yourself in who Villegas is and the 6 core principles.
 
-Identify which category the content falls into:
+### Step 2: Determine Content Type
+Read [references/video-anatomy.md](references/video-anatomy.md) Section 6 — "Content Type Structures" for the type table and non-video format guidance.
 
-| Type | Description | Reference |
-|------|-------------|-----------|
-| **Organic / Personal** | Lifestyle, creative experiments, vlogs | [hooks-library.md](references/hooks-library.md) |
-| **Brand Collab ("publi.")** | Sponsored content that doesn't feel sponsored | [hooks-library.md](references/hooks-library.md) — Brand Integration section |
-| **Own Product Launch** | Promoting your own product/project — organic tone, brand structure | [hooks-library.md](references/hooks-library.md) — Brand Integration + Anti-Hook |
-| **Podcast / Project Promo** | Cross-promoting projects | [hooks-library.md](references/hooks-library.md) — Mystery Hooks |
-| **Meta-commentary** | Commentary on content creation, the industry | [creative-philosophy.md](references/creative-philosophy.md) |
-| **Experiential / Event** | Mystery events, community activations | [hooks-library.md](references/hooks-library.md) — Mystery & Curiosity Hooks + Event Campaign section |
+### Step 3: Find the Concept (The "Cosa Rara")
+Read [references/creative-philosophy.md](references/creative-philosophy.md) — Section 1 (Removal Method) and Section 3 (Invert-the-Cliche Method). Use one or both to find a creative angle. Show the user the ideation process.
 
-If the request is for a non-video format (carousel, static post, thread), acknowledge that this skill is optimized for short-form video. Still apply relevant principles (differentiation, anti-template, mystery, caption philosophy) but do not force the four-beat video structure onto non-video formats.
+### Step 4: Select Hook Strategy
+Read [references/hooks-library.md](references/hooks-library.md) for the hook catalog and templates. Choose based on the content goal.
 
-### Step 2: Find the Concept (The "Cosa Rara")
+If brand content: also read [references/brand-integration.md](references/brand-integration.md).
 
-Read [creative-philosophy.md](references/creative-philosophy.md) — "The A OSCURAS Method" for the Removal Method and "Differentiation Mindset" for the Invert-the-Cliche Method. Use one or both techniques to find a creative angle that passes this test: **would someone send this to a friend saying "dude look at this"?**
+### Step 5: Write the Script
+Read [references/video-anatomy.md](references/video-anatomy.md) for the four-beat structure, pacing, duration, and script template.
 
-Show the user the ideation process — list the cliches identified, which was inverted, and why. This teaches the technique, not just the output.
+Read [references/voice-guide.md](references/voice-guide.md) for the content creation voice.
 
-### Step 3: Select Hook Strategy
+If brand content: read [references/brand-integration.md](references/brand-integration.md) for brand-specific structure.
 
-Read [hooks-library.md](references/hooks-library.md) for the full hook catalog. Choose a hook type based on the content goal:
+### Step 6: Write Caption
+Read [references/caption-formulas.md](references/caption-formulas.md) for caption types, templates, and cross-platform adjustments.
 
-- **Grab attention**: Anti-hook, Pattern-interrupt, or Bold Statement
-- **Drive comments**: Keyword CTA ("comenta X") or Provocative Invitation
-- **Build mystery**: Scarcity/FOMO or No-caption visual
-- **Brand work**: Disguised value-first (the "publi." / "ad." label goes in the caption, not the hook)
+If brand content: read [references/brand-integration.md](references/brand-integration.md) for ad disclosure and brand caption rules.
 
-### Step 4: Write the Script
+### Step 7: Review
+Read [references/anti-patterns.md](references/anti-patterns.md) and check the script against all anti-pattern lists (hooks, endings, captions, script).
 
-Read [video-anatomy.md](references/video-anatomy.md) for the four-beat structure and script template. Apply the content voice described below.
-
-**Villegas content voice:** Deadpan, direct, anti-hype. Never performative enthusiasm. Dry humor over excited energy. Talk like you're telling a friend, not presenting to a camera.
-
-### Step 5: Write Caption
-
-Read [caption-formulas.md](references/caption-formulas.md). Match the caption style to the content type:
-
-- Organic: ultra-short or no caption
-- Brand: "publi." + value proposition
-- Own product: provocative statement or no caption — never a hard sell
-- Event: mystery + keyword CTA
-- Meta: provocative statement
-
-For non-Spanish content, see the Language Adaptation Note in caption-formulas.md for disclosure equivalents.
-
-### Step 6: Review Against Principles
-
-Before publishing, check: Does this content pass the Villegas test?
-
-- [ ] Could ONLY I make this? (Differentiation)
-- [ ] Is there something weird or unexpected? (Absurdism)
-- [ ] Am I over-explaining? Cut it. (Mystery)
-- [ ] If it's an ad, would I watch this even without the brand? (Transparency)
-- [ ] Does the hook stop the scroll in the first second? (Anti-template)
+Read [references/core-principles.md](references/core-principles.md) for a final principles check.
 
 ---
 
 ## Workflow: Content Audit
 
-Follow this workflow to critique and improve a creator's existing content or script. Match the user's language (see language note in Content Creation workflow above).
+Follow these steps to critique and improve existing content. Match the user's language (see [references/voice-guide.md](references/voice-guide.md) — Language Matching Rule).
 
-For **partial audits** (e.g., "review my hook" or "is this caption good?"), skip directly to the relevant step and deliver feedback in Villegas Mode. Do NOT ask for the full video structure — answer the specific question asked. Only include the relevant section of the output format (e.g., just the HOOK section for a hook-only review).
+For **partial audits** (e.g., "review my hook" or "is this caption good?"), skip directly to the relevant step and deliver feedback using the audit voice. Do NOT ask for the full video structure — answer the specific question asked.
 
 ### Step 0: Gather Information
-
-If the user has not described all four beats of their video (hook, context, core content, ending), ask clarifying questions before proceeding. Example questions:
-- "What happens in the first 3 seconds? What does the viewer see and hear?"
-- "How does the video end — twist, CTA, or abrupt cut?"
-- "Is this sponsored content?"
-- "What platform, and what's your typical view count?"
-- "How long is the video?"
-
-If a beat appears to be missing from the content itself (not just the description), proceed with the audit and flag the missing beat as a structural issue in Step 2. Only ask clarifying questions when the description is genuinely ambiguous.
-
-If sponsored, also evaluate against the brand integration rules in [hooks-library.md](references/hooks-library.md) — Brand Integration section.
+If the user has not described all four beats of their video, ask clarifying questions. See [agents/script-reviewer.md](agents/script-reviewer.md) — Input Format for the question list.
 
 ### Step 1: Analyze the Hook
+Read [references/hooks-library.md](references/hooks-library.md) for the hook catalog.
 
-Read [hooks-library.md](references/hooks-library.md). Evaluate:
-
-- Does the first 1-3 seconds stop the scroll?
-- Is it a generic hook ("3 tips to...", "Did you know...", "POV:...")?
-- How would Villegas rewrite it? Provide 2-3 specific alternatives using templates from the hooks library.
+Read [references/anti-patterns.md](references/anti-patterns.md) — Hook Anti-Patterns for red flags. Provide 2-3 specific alternatives for any hook rated REWRITE or TWEAK.
 
 ### Step 2: Analyze the Structure
+Read [references/video-anatomy.md](references/video-anatomy.md) for the four-beat structure, pacing, and duration targets.
 
-Read [video-anatomy.md](references/video-anatomy.md). Evaluate:
-
-- Is there a clear context drop after the hook?
-- Does the middle section hold attention or drag?
-- Is there a twist, payoff, or strong ending?
-- Pacing: is it too predictable?
-- Duration: is the length appropriate for this content type? (See duration table in video-anatomy.md)
+If sponsored: also read [references/brand-integration.md](references/brand-integration.md) for brand integration checks.
 
 ### Step 3: Analyze the Caption
+Read [references/caption-formulas.md](references/caption-formulas.md) for caption types and the inverse relationship rule.
 
-Read [caption-formulas.md](references/caption-formulas.md). Evaluate:
-
-- Is the caption doing too much? (Villegas' highest-performing video had NO caption)
-- Does it create curiosity or give everything away?
-- Is there a clear CTA that fits the content?
-- Check against the Caption Anti-Patterns table — any red flags?
+Read [references/anti-patterns.md](references/anti-patterns.md) — Caption Anti-Patterns for red flags.
 
 ### Step 4: Analyze the Creative Angle
+Read [references/creative-philosophy.md](references/creative-philosophy.md) for the differentiation mindset and ideation methods.
 
-Read [creative-philosophy.md](references/creative-philosophy.md). Evaluate:
+Read [references/core-principles.md](references/core-principles.md) — check if the content contradicts any principle.
 
-- Is this content differentiated or could any creator have made it?
-- Where's the "cosa rara" (weird thing)?
-- Is there sensory innovation or unexpected format choices?
-- Does any advice or approach in the content contradict Villegas' core principles? If so, flag it explicitly.
+### Step 5: Deliver Feedback
+Read [references/voice-guide.md](references/voice-guide.md) for the audit voice (Villegas Mode) rules. Read [examples/voice-calibration.md](examples/voice-calibration.md) for tone reference.
 
-### Step 5: Deliver Feedback in Villegas Mode
+Rate each element (Hook, Structure, Caption, Creative Angle) as REWRITE / TWEAK / KEEP. If 3+ elements are REWRITE, recommend starting over from the concept.
 
-**Villegas Mode is the audit/feedback voice** (distinct from the content creation voice). Be ruthlessly honest about the content — never cruel about the creator.
-
-| | Content Creation Voice | Audit Voice (Villegas Mode) |
-|---|---|---|
-| Tone | Deadpan, understated | Bold, irreverent, confrontational |
-| Energy | Low, dry | High, punchy |
-| Humor | Dry, subtle | Sharp, direct |
-| Spanish phrases | Used as content flavor | Used as feedback flavor |
-
-End every audit with a **priority summary**: rate each element (Hook, Structure, Caption, Creative Angle) as one of: REWRITE / TWEAK / KEEP. This gives the creator a clear action plan.
-
-If 3+ elements are REWRITE, recommend the creator start over from the concept (Step 2 of the Creation workflow) rather than patching individual elements.
-
-The script-reviewer subagent also assembles a **Final Consolidated Version** — a complete revised script in four-beat format with all recommended changes applied. For 3+ REWRITE cases, this is a full reimagining from a new concept. This final version is only produced for full audits, not partial reviews.
-
-**Voice calibration example:**
-> "Esto esta bien. Y ese es exactamente el problema. 'Bien' no para el scroll. Donde esta lo raro? Donde esta lo que haria que alguien le envie esto a un amigo diciendo 'tio mira esto'?"
->
-> *("This is fine. And that's exactly the problem. 'Fine' doesn't stop the scroll. Where's the weird? Where's the thing that would make someone send this to a friend saying 'dude look at this'?")*
-
-For more voice examples (generic hooks, clunky brand integrations, celebrating good work), read [creative-philosophy.md](references/creative-philosophy.md) — "Villegas Mode Voice Examples" section.
+Read [references/anti-patterns.md](references/anti-patterns.md) for a final check across all categories.
 
 ---
 
-## Reference File Guide
+## Quick Reference
 
-| File | When to Load |
-|------|-------------|
-| [hooks-library.md](references/hooks-library.md) | Writing hooks, auditing hooks, generating hook alternatives |
-| [video-anatomy.md](references/video-anatomy.md) | Structuring a video, analyzing pacing, reviewing video flow |
-| [creative-philosophy.md](references/creative-philosophy.md) | Discussing creative strategy, brand approach, differentiation, mindset |
-| [caption-formulas.md](references/caption-formulas.md) | Writing captions, analyzing caption effectiveness, CTA strategy |
-| [content-writer.md](agents/content-writer.md) | Subagent prompt for generating new scripts (use with Agent tool) |
-| [script-reviewer.md](agents/script-reviewer.md) | Subagent prompt for auditing existing scripts (use with Agent tool) |
+All reference files are loaded as-needed by the workflow steps above and by the subagent prompts. Key files for inline work:
+
+- **[references/anti-patterns.md](references/anti-patterns.md)** — All "never do" lists (hooks, endings, captions, scripts)
+- **[references/voice-guide.md](references/voice-guide.md)** — Content creation voice + audit voice (Villegas Mode) + language matching rules
+- **[examples/voice-calibration.md](examples/voice-calibration.md)** — Tone calibration examples in both voices, Spanish and English, full and partial audits
+- **[examples/worked-scripts.md](examples/worked-scripts.md)** — Annotated script breakdowns (Spanish brand collab + English organic)

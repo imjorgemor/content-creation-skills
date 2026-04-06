@@ -9,6 +9,10 @@
 6. Content Type Structures
 7. Script Template
 
+For brand-specific structures (Brand Collab, Own Product), see [brand-integration.md](brand-integration.md).
+For weak endings to avoid, see [anti-patterns.md](anti-patterns.md) — Ending Anti-Patterns section.
+For worked script examples, see [worked-scripts.md](../examples/worked-scripts.md).
+
 ---
 
 ## 1. The Four-Beat Structure
@@ -28,20 +32,18 @@ HOOK (0-3s) -> CONTEXT DROP (3-8s) -> CORE (8-40s) -> TWIST/CTA (last 3-5s)
 - Give JUST enough context to understand what's happening.
 - Don't over-explain. One sentence maximum.
 - This is where the viewer decides to stay or leave.
-- Example: In the creative block video (223K views), the context is "four steps to overcome creative block" — simple, clear, moves fast.
 
 ### Beat 3: Core Content (8-40 seconds)
 - The meat. This is where the value, entertainment, or story lives.
 - Key rule: **every 5-8 seconds, something must change** — a cut, a new angle, a new piece of information, a shift in energy.
 - Villegas avoids talking-head monologues. He moves, shows, demonstrates.
-- For brand content: the product appears here, naturally woven into the narrative.
 
 ### Beat 4: Twist or CTA (last 3-5 seconds)
 - End with either:
-  - A **twist** that recontextualizes everything (the beer reveal in the creative block video)
+  - A **twist** that recontextualizes everything
   - A **question** that drives comments
   - A **callback** to the hook (circular structure)
-  - **Nothing** — just end. Abrupt endings work when the content is strong enough (304K location video)
+  - **Nothing** — just end. Abrupt endings work when the content is strong enough
 
 ---
 
@@ -66,7 +68,6 @@ Villegas uses **irregular pacing** — not the standard "fast cuts every 2 secon
 ### The Non-Edit
 - Some of his highest-performing content uses minimal editing
 - A single continuous shot with raw audio can outperform a heavily edited piece
-- The lamp video (240K views) is essentially: arrive, unbox, place, done. Minimal cuts.
 
 ---
 
@@ -138,18 +139,18 @@ Villegas uses **irregular pacing** — not the standard "fast cuts every 2 secon
 
 ## 6. Content Type Structures
 
-### Structure: Brand Collab ("publi.")
+### Determining Content Type
 
-```
-"publi." label in caption
-Hook: Genuine problem or curiosity (NOT the brand)
-Context: "I've been dealing with [problem]..."
-Core: Authentic exploration/solution (brand woven in naturally)
-Twist: Brand reveal as the resolution — feels earned, not forced
-Product visible: 5-8 seconds max total (less is better)
-```
+| Type | Description |
+|------|-------------|
+| **Organic / Personal** | Lifestyle, creative experiments, vlogs |
+| **Brand Collab ("publi.")** | Sponsored content that doesn't feel sponsored — see [brand-integration.md](brand-integration.md) |
+| **Own Product Launch** | Promoting your own product/project — see [brand-integration.md](brand-integration.md) |
+| **Podcast / Project Promo** | Cross-promoting projects |
+| **Meta-commentary** | Commentary on content creation, the industry |
+| **Experiential / Event** | Mystery events, community activations |
 
-Example: See the 223K creative block video worked example in Section 7 below — demonstrates all of these principles.
+If the request is for a non-video format (carousel, static post, thread), acknowledge that this skill is optimized for short-form video. Still apply relevant principles (differentiation, anti-template, mystery, caption philosophy) but do not force the four-beat video structure onto non-video formats.
 
 ### Structure: Creative Experiment
 
@@ -160,8 +161,6 @@ Core: The experiment unfolding — reactions, surprises
 End: Abrupt or with a callback to the concept
 ```
 
-Example: The improvisation/psicopatia video (97.3K)
-
 ### Structure: Lifestyle / Visual
 
 ```
@@ -171,8 +170,6 @@ End: Let it fade naturally or cut abruptly
 Caption: None or ultra-minimal
 ```
 
-Example: Tufia location video (304K)
-
 ### Structure: Podcast Promo
 
 ```
@@ -181,47 +178,6 @@ Context: Guest intro or topic tease
 Core: 2-3 best moments spliced together
 CTA: "Ya disponible en YT y Spotify"
 ```
-
-Example: A OSCURAS episode promos
-
-### Structure: Own Product Launch
-
-```
-Hook: Genuine problem or surprising insight (NOT the product)
-Context: "Here's what [niche] actually looks like..." — subvert expectations
-Core: Authentic experience — show the real, messy version, not the polished pitch
-Product: Appears naturally mid-core (3 seconds max) — no lingering UI demo, no feature list
-End: Insight or punchline that reframes the whole video. No CTA in the video. (For conversion strategies, see Commercial Reality Note below.) No "link in bio."
-Caption: Provocative one-liner from the video — no product name, no link, no hashtags
-```
-
-Key differences from Brand Collab:
-- No "publi." / "ad." label needed — it's your product
-- Product can appear slightly earlier since trust is inherent
-- Tone is more personal (your problem, your solution)
-- For apps/software: show the interface briefly, as a natural part of the action — never a staged demo or walkthrough. The product is a prop in the story, not the star.
-
-### Commercial Reality Note (Own Product)
-
-Villegas can afford pure brand-building because he monetizes through brand deals. If you need direct conversions (SaaS sign-ups, app downloads, purchases), adapt the "no CTA" principle:
-
-- **In the video**: Still no verbal CTA. The content IS the pitch.
-- **In the caption**: A provocative one-liner is fine. No product name or link.
-- **In the comments**: Pin a comment with the link or use a keyword CTA ("comenta 'DEMO' y te envio el link") to drive DM automation.
-- **In the bio**: Keep your link there. People who want to find it will find it.
-
-The goal: never break the content's spell to sell. Let the conversion happen outside the frame.
-
-### Weak Endings to Avoid (All Content Types)
-
-Never end with:
-- "Link in bio!" — dead-end CTA, no engagement
-- "Follow for part 2!" — fake serialization, viewer didn't ask for commitment
-- "Like and subscribe!" — begging for engagement signals weak content
-- "What do you think? Comment below!" — generic prompt, zero specificity
-- Logo animation + tagline — this is TV, not TikTok
-
-Strong endings: abrupt cut, callback to the hook, one-line twist, a question so specific it demands an answer, or just... nothing. End.
 
 ---
 
@@ -250,35 +206,3 @@ Use this format when writing a Villegas-style script. Include visual directions,
 **CAPTION:**
 [Caption text — or "None"]
 ```
-
-### Worked Example: Brand Collab (45s)
-
-```
-**HOOK (0-3s)**
-[Handheld, close-up of hands holding an eel. No context. Ambient sound only.]
-(No dialogue — visual hook)
-
-**CONTEXT DROP (3-6s)**
-[Cut to creator at desk, surrounded by crumpled paper]
-"Four steps to overcome a creative block."
-
-**CORE (6-38s)**
-[Step 1: Creator stares at blank screen. Jump cut — 3 seconds.]
-"Step one: stare at nothing. Seriously."
-[Step 2: Cut to YouTube — eel videos playing. Close-up of screen.]
-"Step two: watch eel videos. Don't ask why."
-[Step 3: Creator walks outside, handheld, no music. 8 seconds of ambient city sound.]
-"Step three: leave the house. Revolutionary, I know."
-[Step 4: Back at desk. Opens a beer. Camera lingers on the brand label — 2 seconds, natural, not staged.]
-"Step four: a Reset."
-
-**TWIST (38-45s)**
-[Creator takes a sip. Looks at camera. Half-smile.]
-"Hacer un Reset es necesario."
-[Smash cut to black. No music. No CTA.]
-
-**CAPTION:**
-publi. Superar un bloqueo creativo en cuatro pasos. Hacer un Reset es necesario.
-```
-
-This is based on Villegas' 223K-view beer ad — the top comment was: *"The fact that this guy manages to sneak a beer campaign into a Reel about creative blocks and eels seems sublime."*
